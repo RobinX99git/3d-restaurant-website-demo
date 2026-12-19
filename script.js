@@ -89,3 +89,18 @@ const observer = new IntersectionObserver(
   { threshold: 0.15 }
 );
 document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+// ---------- Flavour profile quiz ----------
+const quizButtons = document.querySelectorAll(".quiz-options button");
+const quizResult = document.querySelector(".quiz-result");
+const quizTitle = document.querySelector(".quiz-result-title");
+const quizNote = document.querySelector(".quiz-result-note");
+quizButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    quizButtons.forEach((b) => b.classList.remove("selected"));
+    btn.classList.add("selected");
+    quizTitle.textContent = "Your match: " + btn.dataset.dish;
+    quizNote.textContent = btn.dataset.note;
+    quizResult.hidden = false;
+  });
+});
