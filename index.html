@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dhaka Spice House — Taste the Magic</title>
+<meta name="description" content="Dhaka Spice House — modern restaurant with 3D animated website demo. Biryani, kebabs, curries and more. Order on WhatsApp." />
+<link rel="stylesheet" href="styles.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+<script type="importmap">
+{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" } }
+</script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#">🌶️ Dhaka <span>Spice House</span></a>
+  <nav>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#visit">Visit Us</a>
+  </nav>
+  <a class="btn btn-small" href="https://wa.me/36123456789" target="_blank" rel="noopener">Order on WhatsApp</a>
+</header>
+
+<section class="hero">
+  <canvas id="scene"></canvas>
+  <div class="hero-content">
+    <p class="hero-kicker">Welcome to</p>
+    <h1>Dhaka Spice House</h1>
+    <p class="hero-sub">Authentic Bangladeshi flavours in the heart of Budapest — biryani, kebabs & curries made fresh every day.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#menu">See the Menu</a>
+      <a class="btn btn-ghost" href="tel:+36123456789">📞 Call to Book</a>
+    </div>
+  </div>
+  <div class="scroll-hint">Scroll ↓</div>
+</section>
+
+<section id="menu" class="section">
+  <h2>Our Menu</h2>
+  <p class="section-sub">Most loved dishes — full menu in the restaurant.</p>
+  <div class="cards">
+    <article class="card reveal">
+      <div class="card-img img-biryani">🍛</div>
+      <h3>Chicken Biryani</h3>
+      <p>Fragrant basmati, tender chicken, secret spice mix.</p>
+      <div class="price">3,490 Ft</div>
+    </article>
+    <article class="card reveal">
+      <div class="card-img img-kebab">🍢</div>
+      <h3>Beef Kebab Platter</h3>
+      <p>Charcoal-grilled kebabs with naan and mint sauce.</p>
+      <div class="price">4,290 Ft</div>
+    </article>
+    <article class="card reveal">
+      <div class="card-img img-curry">🥘</div>
+      <h3>Butter Chicken</h3>
+      <p>Creamy tomato curry, best with garlic naan.</p>
+      <div class="price">3,790 Ft</div>
+    </article>
+    <article class="card reveal">
+      <div class="card-img img-dessert">🍮</div>
+      <h3>Mishti Doi</h3>
+      <p>Sweet Bengali yoghurt, made in-house daily.</p>
+      <div class="price">1,290 Ft</div>
+    </article>
+  </div>
+</section>
+
+<section id="about" class="section alt">
+  <h2>Why Guests Love Us</h2>
+  <div class="features">
+    <div class="feature reveal"><span>🔥</span><h3>Fresh Daily</h3><p>Spices ground in-house, bread baked to order.</p></div>
+    <div class="feature reveal"><span>💬</span><h3>Easy Ordering</h3><p>One tap on WhatsApp — your food is on the way.</p></div>
+    <div class="feature reveal"><span>⭐</span><h3>4.9 Rated</h3><p>Loved by locals and the Bangladeshi community.</p></div>
+    <div class="feature reveal"><span>🚴</span><h3>Fast Delivery</h3><p>Hot food at your door in about 30 minutes.</p></div>
+  </div>
+</section>
+
+<section id="gallery" class="section">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <div class="g-item g1 reveal">🍛</div>
+    <div class="g-item g2 reveal">🫓</div>
+    <div class="g-item g3 reveal">🍗</div>
+    <div class="g-item g4 reveal">🍮</div>
+    <div class="g-item g5 reveal">🥗</div>
+    <div class="g-item g6 reveal">☕</div>
+  </div>
+</section>
+
+<section id="visit" class="section alt">
+  <h2>Visit Us</h2>
+  <div class="visit-grid">
+    <div class="visit-info reveal">
+      <p><strong>📍 Address</strong><br/>Example Street 12, 1085 Budapest</p>
+      <p><strong>🕐 Opening hours</strong><br/>Mon–Sun: 11:00 – 22:00</p>
+      <p><strong>📞 Phone</strong><br/><a href="tel:+36123456789">+36 1 234 5678</a></p>
+      <a class="btn" href="https://wa.me/36123456789" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+    </div>
+    <iframe class="map reveal" title="Map" loading="lazy"
+      src="https://www.google.com/maps?q=Budapest&output=embed"></iframe>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Dhaka Spice House — Demo website built by Robin Mia</p>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/36123456789" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
