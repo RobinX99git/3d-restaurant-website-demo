@@ -6,26 +6,26 @@
   "use strict";
 
   var KB = [
-    { keys: ["biryani", "chicken biryani"], reply: "Our Chicken Biryani is 3,490 Ft — layered basmati with saffron, served with raita. It is our most loved dish. Want to order it on WhatsApp?" },
-    { keys: ["kebab", "platter", "beef"], reply: "The Beef Kebab Platter is 4,290 Ft — charcoal-grilled kebabs with naan and house chutneys, great for sharing." },
-    { keys: ["butter chicken", "butter"], reply: "Butter Chicken is 3,790 Ft — creamy tomato curry with tandoori chicken. Mild, rich and perfect with naan." },
-    { keys: ["mishti", "doi", "dessert", "desserts", "sweet", "sweets"], reply: "For dessert we have Mishti Doi at 1,290 Ft — traditional Bengali sweet yogurt, made fresh daily." },
-    { keys: ["menu", "food", "dish", "eat", "price", "prices", "cost"], reply: "Here are our favourites: Chicken Biryani 3,490 Ft · Beef Kebab Platter 4,290 Ft · Butter Chicken 3,790 Ft · Mishti Doi 1,290 Ft. Ask me about any dish, or tap Order on WhatsApp to see the full menu." },
-    { keys: ["open", "hours", "close", "when"], reply: "We are open every day from 11:00 to 22:00. The kitchen takes its last orders at 21:30." },
-    { keys: ["where", "location", "address", "find"], reply: "You will find us in Budapest — the address and map are in the Visit section of this page. Tap Order on WhatsApp and we will send you the exact location pin." },
-    { keys: ["delivery", "deliver", "takeaway", "take away", "pickup"], reply: "Yes, we do takeaway and local delivery. Order on WhatsApp and tell us your address — delivery usually takes 30–45 minutes." },
-    { keys: ["book", "table", "reserve", "reservation"], reply: "You can book a table on WhatsApp — just send your name, date, time and how many guests. We confirm within a few minutes during opening hours." },
-    { keys: ["vegetarian", "vegan", "halal", "spicy", "allergy", "gluten"], reply: "We have vegetarian options, and most dishes can be made mild or extra spicy — just tell us when you order. For allergies, message us on WhatsApp and the kitchen will advise you directly." },
-    { keys: ["hello", "hi", "hey", "salam"], reply: "Hello and welcome to Dhaka Spice House! Ask me about our menu, prices, opening hours, delivery or booking a table." },
-    { keys: ["thank", "thanks"], reply: "You are very welcome! We hope to see you soon at Dhaka Spice House." },
-    { keys: ["order", "buy"], reply: "Ordering is easy: tap the green WhatsApp button on this page, tell us what you would like, and we will confirm your order right away." },
-    { keys: ["pay", "payment", "card", "cash", "szep"], reply: "We accept cash and bank cards, and SZÉP card too. For delivery orders you can pay by card or cash when your food arrives." },
-    { keys: ["where can i park", "park", "parking", "car"], reply: "There is street parking near the restaurant, and we are a short walk from the nearest tram stop. Tap Order on WhatsApp and we will send you the exact location pin." },
-    { keys: ["wifi", "wi-fi", "internet"], reply: "Yes, we have free Wi-Fi for guests — just ask our team for the password when you arrive." },
-    { keys: ["catering", "party", "group", "event", "birthday"], reply: "Yes, we cater for parties and events! Send us your date and guest count on WhatsApp and we will prepare a menu offer for you." },
-    { keys: ["kids menu", "kid", "kids", "child", "children", "family"], reply: "Families are very welcome — we can make any dish mild for children, and the Beef Kebab Platter is great for sharing." }
+    { keys: ["biryani", "chicken biryani"], reply: "Our Chicken Biryani is 2,890 Ft. We also have Beef Biryani 3,490 Ft, Kacchi Biryani 3,590 Ft, Mutton Biryani 3,890 Ft, Prawn Biryani 4,290 Ft and Vegetable Biryani 2,490 Ft." },
+    { keys: ["kacchi", "lamb"], reply: "Kacchi Biryani is 3,590 Ft — one of our special lamb dishes." },
+    { keys: ["morog", "polao"], reply: "Morog Polao is 3,290 Ft." },
+    { keys: ["tandoori"], reply: "Chicken Tandoori (full) is 4,890 Ft." },
+    { keys: ["roast"], reply: "Chicken Roast is 2,150 Ft." },
+    { keys: ["jalfrezi", "jal"], reply: "Chicken Jalfrezi is 2,390 Ft." },
+    { keys: ["jhal", "goru", "beef"], reply: "Spicy Jhal Goru is 2,950 Ft, and Beef Biryani is 3,490 Ft." },
+    { keys: ["menu", "food", "dish", "eat", "price", "prices", "cost"], reply: "Popular dishes: Chicken Biryani 2,890 Ft · Kacchi Biryani 3,590 Ft · Morog Polao 3,290 Ft · Chicken Tandoori (full) 4,890 Ft · Spicy Jhal Goru 2,950 Ft. Ask me about any dish!" },
+    { keys: ["open", "hours", "close", "when"], reply: "We are open Tuesday to Sunday, 12:00 to 23:30. Monday we are closed." },
+    { keys: ["where", "location", "address", "find"], reply: "You will find us at Wesselényi utca 35, Budapest 1077. Call us at +36 30 456 3433 if you need directions." },
+    { keys: ["delivery", "deliver", "takeaway", "take away", "pickup", "wolt", "foodora"], reply: "You can order delivery through Wolt and Foodora. For pickup, call us at +36 30 456 3433." },
+    { keys: ["book", "table", "reserve", "reservation"], reply: "To book a table, please call us at +36 30 456 3433." },
+    { keys: ["halal"], reply: "Yes — our food is 100% halal." },
+    { keys: ["vegetarian", "vegan", "spicy", "allergy", "gluten"], reply: "We have vegetarian options, like Vegetable Biryani at 2,490 Ft. For allergies, please call the kitchen at +36 30 456 3433 so they can advise you directly." },
+    { keys: ["hello", "hi", "hey", "salam"], reply: "Hello and welcome to Dhaka Restaurant! Ask me about our menu, prices, opening hours or delivery." },
+    { keys: ["thank", "thanks"], reply: "You are very welcome! We hope to see you soon at Dhaka Restaurant." },
+    { keys: ["order", "buy"], reply: "You can order on Wolt or Foodora, or call us at +36 30 456 3433." },
+    { keys: ["phone", "call", "contact", "email"], reply: "You can reach us at +36 30 456 3433 or info@dhakarestaurant.com." }
   ];
-  var FALLBACK = "Good question! I can help with our menu, prices, opening hours, delivery and table booking. For anything else, tap Order on WhatsApp and our team will answer you personally.";
+  var FALLBACK = "Good question! I can help with our menu, prices, opening hours and delivery. For anything else, call us at +36 30 456 3433 and our team will answer you personally.";
 
   function answer(text) {
     var t = " " + String(text || "").toLowerCase().replace(/[^a-z0-9 ]/g, " ").replace(/ +/g, " ") + " ";
@@ -63,7 +63,7 @@
   btn.className = "dsh-chat-btn"; btn.textContent = "🤖 Ask our AI assistant";
   var box = document.createElement("div");
   box.className = "dsh-chat";
-  box.innerHTML = '<div class="dsh-head">Dhaka Spice House assistant<small>Ask about menu, hours, delivery, booking</small></div>'
+  box.innerHTML = '<div class="dsh-head">Dhaka Restaurant assistant<small>Ask about menu, hours, delivery, booking</small></div>'
     + '<div class="dsh-msgs"></div>'
     + '<div class="dsh-chips"></div>'
     + '<div class="dsh-row"><input type="text" placeholder="Type your question…" aria-label="Chat message"><button type="button">Send</button></div>';
