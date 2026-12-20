@@ -80,11 +80,7 @@ async function handleRequest(request, env) {
     headers: { "Content-Type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
     body: JSON.stringify(buildGeminiRequest(question))
   });
-  if (!res.ok) {
-    var detail = "";
-    try { detail = (await res.text()).slice(0, 300); } catch (e) {}
-    return new Response(JSON.stringify({ fallback: true, upstream: res.status, detail: detail }), { headers: headers });
-  }
+  if (!res.ok) return new Response(JSON.stringify({ fallback: true }), { headers: headers });
   var answer = parseGeminiResponse(await res.json());
   if (!answer) return new Response(JSON.stringify({ fallback: true }), { headers: headers });
   return new Response(JSON.stringify({ answer: answer }), { headers: headers });
