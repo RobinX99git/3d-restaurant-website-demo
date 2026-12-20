@@ -75,12 +75,16 @@ async function handleRequest(request, env) {
   if (!question) return new Response(JSON.stringify({ error: "empty question" }), { status: 400, headers: headers });
   if (!env.GEMINI_API_KEY) return new Response(JSON.stringify({ fallback: true }), { headers: headers });
 
-  var res = await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent", {
+  var res = await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent", {
     method: "POST",
     headers: { "Content-Type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
     body: JSON.stringify(buildGeminiRequest(question))
   });
-  if (!res.ok) return new Response(JSON.stringify({ fallback: true }), { headers: headers });
+  if (!res.ok) {
+    var detail = "";
+    try { detail = (await res.text()).slice(0, 300); } catch (e) {}
+    return new Response(JSON.stringify({ fallback: true, upstream: res.status, detail: detail }), { headers: headers });
+  }
   var answer = parseGeminiResponse(await res.json());
   if (!answer) return new Response(JSON.stringify({ fallback: true }), { headers: headers });
   return new Response(JSON.stringify({ answer: answer }), { headers: headers });
