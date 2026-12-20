@@ -9,7 +9,7 @@
     { keys: ["biryani", "chicken biryani"], reply: "Our Chicken Biryani is 3,490 Ft — layered basmati with saffron, served with raita. It is our most loved dish. Want to order it on WhatsApp?" },
     { keys: ["kebab", "platter", "beef"], reply: "The Beef Kebab Platter is 4,290 Ft — charcoal-grilled kebabs with naan and house chutneys, great for sharing." },
     { keys: ["butter chicken", "butter"], reply: "Butter Chicken is 3,790 Ft — creamy tomato curry with tandoori chicken. Mild, rich and perfect with naan." },
-    { keys: ["mishti", "doi", "dessert", "sweet"], reply: "For dessert we have Mishti Doi at 1,290 Ft — traditional Bengali sweet yogurt, made fresh daily." },
+    { keys: ["mishti", "doi", "dessert", "desserts", "sweet", "sweets"], reply: "For dessert we have Mishti Doi at 1,290 Ft — traditional Bengali sweet yogurt, made fresh daily." },
     { keys: ["menu", "food", "dish", "eat", "price", "prices", "cost"], reply: "Here are our favourites: Chicken Biryani 3,490 Ft · Beef Kebab Platter 4,290 Ft · Butter Chicken 3,790 Ft · Mishti Doi 1,290 Ft. Ask me about any dish, or tap Order on WhatsApp to see the full menu." },
     { keys: ["open", "hours", "close", "when"], reply: "We are open every day from 11:00 to 22:00. The kitchen takes its last orders at 21:30." },
     { keys: ["where", "location", "address", "find"], reply: "You will find us in Budapest — the address and map are in the Visit section of this page. Tap Order on WhatsApp and we will send you the exact location pin." },
@@ -23,17 +23,17 @@
     { keys: ["where can i park", "park", "parking", "car"], reply: "There is street parking near the restaurant, and we are a short walk from the nearest tram stop. Tap Order on WhatsApp and we will send you the exact location pin." },
     { keys: ["wifi", "wi-fi", "internet"], reply: "Yes, we have free Wi-Fi for guests — just ask our team for the password when you arrive." },
     { keys: ["catering", "party", "group", "event", "birthday"], reply: "Yes, we cater for parties and events! Send us your date and guest count on WhatsApp and we will prepare a menu offer for you." },
-    { keys: ["kid", "child", "family"], reply: "Families are very welcome — we can make any dish mild for children, and the Beef Kebab Platter is great for sharing." }
+    { keys: ["kids menu", "kid", "kids", "child", "children", "family"], reply: "Families are very welcome — we can make any dish mild for children, and the Beef Kebab Platter is great for sharing." }
   ];
   var FALLBACK = "Good question! I can help with our menu, prices, opening hours, delivery and table booking. For anything else, tap Order on WhatsApp and our team will answer you personally.";
 
   function answer(text) {
-    var t = " " + String(text || "").toLowerCase().replace(/[^a-z0-9 ]/g, " ") + " ";
+    var t = " " + String(text || "").toLowerCase().replace(/[^a-z0-9 ]/g, " ").replace(/ +/g, " ") + " ";
     var best = null, bestScore = 0;
     for (var i = 0; i < KB.length; i++) {
       var score = 0;
       for (var k = 0; k < KB[i].keys.length; k++) {
-        if (t.indexOf(KB[i].keys[k]) !== -1) score += KB[i].keys[k].length;
+        if (t.indexOf(" " + KB[i].keys[k] + " ") !== -1) score += KB[i].keys[k].length;
       }
       if (score > bestScore) { bestScore = score; best = KB[i]; }
     }
@@ -78,10 +78,27 @@
     d.className = "dsh-m " + (mine ? "dsh-me" : "dsh-bot");
     d.textContent = text; msgs.appendChild(d); msgs.scrollTop = msgs.scrollHeight;
   }
+  /* Gemini proxy (Cloudflare Worker). Empty = local knowledge-base mode.
+     After deploying worker/chatbot-worker.js, paste the worker URL here. */
+  var PROXY_URL = "";
+
   function ask(text) {
     if (!text.trim()) return;
     add(text, true);
-    setTimeout(function () { add(answer(text), false); }, 350);
+    if (!PROXY_URL) { setTimeout(function () { add(answer(text), false); }, 350); return; }
+    var done = false;
+    var timer = setTimeout(function () { if (!done) { done = true; add(answer(text), false); } }, 9000);
+    fetch(PROXY_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ question: text })
+    }).then(function (r) { return r.json(); }).then(function (data) {
+      if (done) return; done = true; clearTimeout(timer);
+      add(data && data.answer ? data.answer : answer(text), false);
+    }).catch(function () {
+      if (done) return; done = true; clearTimeout(timer);
+      add(answer(text), false);
+    });
   }
   ["See the menu", "Opening hours", "Book a table", "Delivery?"].forEach(function (label) {
     var c = document.createElement("button"); c.type = "button"; c.textContent = label;
