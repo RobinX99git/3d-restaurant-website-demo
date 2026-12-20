@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Dhaka Spice House — Food that awakens stories</title>
+<title>Dhaka Spice House — Biryani &amp; Bangladeshi kitchen in Budapest</title>
 <meta name="description" content="Dhaka Spice House — a modern restaurant website demo with 3D animation and brand storytelling. Biryani, kebabs, curries. Order on WhatsApp." />
 <link rel="stylesheet" href="styles.css" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500;1,700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500;1,700&family=Poppins:wght@300;400;600&family=Caveat:wght@600&display=swap" rel="stylesheet" />
 <script type="importmap">
 { "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" } }
 </script>
@@ -15,128 +15,128 @@
 <body>
 
 <header class="nav">
-  <a class="logo" href="#">🌶️ Dhaka <span>Spice House</span></a>
+  <a class="logo" href="#">Dhaka <span>Spice House</span></a>
   <nav>
     <a href="#story">Our Story</a>
-    <a href="#journey">The Journey</a>
+    <a href="#journey">How We Cook</a>
     <a href="#menu">Menu</a>
-    <a href="#quiz">Flavour Quiz</a>
+    <a href="#quiz">Pick a Dish</a>
     <a href="#visit">Visit Us</a>
   </nav>
-  <a class="btn btn-small" href="https://wa.me/36123456789" target="_blank" rel="noopener">Order on WhatsApp</a>
+  <a class="btn btn-small" href="https://wa.me/36305550142" target="_blank" rel="noopener">Order on WhatsApp</a>
 </header>
 
 <section class="hero">
   <canvas id="scene"></canvas>
   <div class="hero-content">
-    <p class="hero-kicker">Since 2026 · Budapest</p>
-    <h1>Food <em>that</em> awakens stories</h1>
-    <p class="hero-sub">From a family's dream in Madaripur to the heart of Budapest — every plate carries a memory of home.</p>
+    <p class="hero-kicker">Wesselényi utca · District VII, Budapest</p>
+    <h1>Biryani like <em>back home</em> in Madaripur</h1>
+    <p class="hero-sub">We are a small Bangladeshi kitchen near Blaha Lujza tér. Kacchi on Fridays, kebabs off the charcoal every evening, and mishti doi made in the morning — not from a packet.</p>
     <div class="hero-actions">
       <a class="btn" href="#menu">See the Menu</a>
-      <a class="btn btn-ghost" href="#story">Our Story</a>
+      <a class="btn btn-ghost" href="#story">Who We Are</a>
     </div>
   </div>
   <div class="scroll-hint">Scroll ↓</div>
 </section>
 
 <section id="story" class="section story">
-  <h2 class="reveal">Born from a family's dream</h2>
+  <h2 class="reveal">Two brothers, one small kitchen</h2>
   <div class="story-grid">
-    <div class="story-photo reveal">👨‍🍳</div>
+    <figure class="story-photo reveal"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=80" alt="Inside the restaurant" loading="lazy"><figcaption>Our dining room on a quiet Tuesday</figcaption></figure>
     <div class="reveal">
-      <p class="lead">Dhaka Spice House began with one suitcase, a bag of spices, and a simple promise: <em>cook like home, serve like family.</em></p>
-      <p>Today our little kitchen feeds students, travellers and neighbours from every corner of Budapest — but every biryani still starts the way grandmother taught us: patience first, spice second, love always.</p>
-      <a class="text-link" href="#journey">Discover the journey →</a>
+      <p class="lead">We came to Budapest from Madaripur with two suitcases and our mother's spice tin. The tin is empty now — we refill it from the same shop back home, twice a year.</p>
+      <p>Most of our guests are students and neighbours from the district. Some come every Friday for kacchi; when the pot is empty, we write "sold out" on the board and that is that. Everything is halal, and the vegetable biryani is not an afterthought — our sister is vegetarian and she checks it.</p>
+      <a class="text-link" href="#journey">How we cook →</a>
     </div>
   </div>
 </section>
 
 <section id="journey" class="section alt">
-  <h2 class="reveal"><em>The</em> journey <em>of</em> flavour</h2>
-  <p class="section-sub reveal">Four steps, one ritual — perfected at every service.</p>
+  <h2 class="reveal">How a biryani happens here</h2>
+  <p class="section-sub reveal">No shortcuts. This is the actual order of our morning.</p>
   <div class="journey">
-    <div class="step reveal"><span class="step-num">01</span><div class="step-icon">🌿</div><h3>Spices</h3><p>Whole spices, ground fresh each morning. No shortcuts, no powders from a packet.</p></div>
-    <div class="step reveal"><span class="step-num">02</span><div class="step-icon">🔥</div><h3>Fire</h3><p>Slow-cooked over real flame so every grain of rice drinks in the flavour.</p></div>
-    <div class="step reveal"><span class="step-num">03</span><div class="step-icon">🍽️</div><h3>Serving</h3><p>Plated hot, garnished by hand, and carried to your table with a smile.</p></div>
-    <div class="step reveal"><span class="step-num">04</span><div class="step-icon">😋</div><h3>Tasting</h3><p>The first bite should feel like a memory — that is our whole recipe.</p></div>
+    <div class="step reveal"><span class="step-num">01</span><h3>Grinding</h3><p>Mondays we grind garam masala — cardamom, cloves, cinnamon, black pepper. The whole street smells it.</p></div>
+    <div class="step reveal"><span class="step-num">02</span><h3>Layering</h3><p>Rice and meat go into the pot in layers with saffron milk and fried onions. Then the lid is sealed with dough.</p></div>
+    <div class="step reveal"><span class="step-num">03</span><h3>Dum</h3><p>The sealed pot sits on low heat for 45 minutes. We do not open it early. Ever. That is the whole secret.</p></div>
+    <div class="step reveal"><span class="step-num">04</span><h3>Serving</h3><p>We open the pot at the table side, so the steam hits you first. Borhani is on the house with kacchi.</p></div>
   </div>
 </section>
 
 <section class="marquee-wrap" aria-label="Moments at Dhaka Spice House">
   <div class="marquee">
-    <div class="m-item m1">🍛<span>Biryani Fridays</span></div>
-    <div class="m-item m2">👨‍👩‍👧<span>Family Sundays</span></div>
-    <div class="m-item m3">🫓<span>Naan, fresh from the oven</span></div>
-    <div class="m-item m4">☕<span>Chai with friends</span></div>
-    <div class="m-item m5">🎉<span>Eid specials</span></div>
-    <div class="m-item m6">🍮<span>Mishti doi, made daily</span></div>
-    <div class="m-item m1">🍛<span>Biryani Fridays</span></div>
-    <div class="m-item m2">👨‍👩‍👧<span>Family Sundays</span></div>
-    <div class="m-item m3">🫓<span>Naan, fresh from the oven</span></div>
-    <div class="m-item m4">☕<span>Chai with friends</span></div>
-    <div class="m-item m5">🎉<span>Eid specials</span></div>
-    <div class="m-item m6">🍮<span>Mishti doi, made daily</span></div>
+    <div class="m-item m1"><span>Kacchi Fridays — 40 portions</span></div>
+    <div class="m-item m2"><span>Closed Mondays (family day)</span></div>
+    <div class="m-item m3"><span>Naan from the tandoor, to order</span></div>
+    <div class="m-item m4"><span>Student discount with ISIC</span></div>
+    <div class="m-item m5"><span>Eid menu every year</span></div>
+    <div class="m-item m6"><span>Mishti doi made each morning</span></div>
+    <div class="m-item m1"><span>Kacchi Fridays — 40 portions</span></div>
+    <div class="m-item m2"><span>Closed Mondays (family day)</span></div>
+    <div class="m-item m3"><span>Naan from the tandoor, to order</span></div>
+    <div class="m-item m4"><span>Student discount with ISIC</span></div>
+    <div class="m-item m5"><span>Eid menu every year</span></div>
+    <div class="m-item m6"><span>Mishti doi made each morning</span></div>
   </div>
 </section>
 
 <section id="menu" class="section">
   <h2 class="reveal">Our Menu</h2>
-  <p class="section-sub reveal">Most loved dishes — full menu in the restaurant.</p>
+  <p class="section-sub reveal">The dishes people actually order. Prices include VAT; student discount with ISIC card.</p>
   <div class="cards">
     <article class="card reveal">
-      <div class="card-img img-biryani">🍛</div>
+      <div class="card-img"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800&q=80" alt="Chicken biryani" loading="lazy"></div>
       <h3>Chicken Biryani</h3>
-      <p>Fragrant basmati, tender chicken, secret spice mix.</p>
-      <div class="price">3,490 Ft</div>
+      <p>Basmati layered with chicken and saffron, sealed and steamed. Our Friday kacchi sells out by 20:00 most weeks.</p>
+      <div class="price">2,890 Ft</div>
     </article>
     <article class="card reveal">
-      <div class="card-img img-kebab">🍢</div>
+      <div class="card-img"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&q=80" alt="Charcoal kebab skewers" loading="lazy"></div>
       <h3>Beef Kebab Platter</h3>
-      <p>Charcoal-grilled kebabs with naan and mint sauce.</p>
-      <div class="price">4,290 Ft</div>
+      <p>Beef kebabs over charcoal, with naan and our mint chutney. Ask for extra green chilli if you mean it.</p>
+      <div class="price">3,950 Ft</div>
     </article>
     <article class="card reveal">
-      <div class="card-img img-curry">🥘</div>
+      <div class="card-img"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&q=80" alt="Butter chicken curry" loading="lazy"></div>
       <h3>Butter Chicken</h3>
-      <p>Creamy tomato curry, best with garlic naan.</p>
-      <div class="price">3,790 Ft</div>
+      <p>Tomato, butter, cream — mild enough for first-timers. Garlic naan is not optional, trust us.</p>
+      <div class="price">3,290 Ft</div>
     </article>
     <article class="card reveal">
-      <div class="card-img img-dessert">🍮</div>
+      <div class="card-img"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=800&q=80" alt="Mishti doi dessert" loading="lazy"></div>
       <h3>Mishti Doi</h3>
-      <p>Sweet Bengali yoghurt, made in-house daily.</p>
+      <p>Sweet set yoghurt in a clay cup, made every morning. When it is gone, it is gone.</p>
       <div class="price">1,290 Ft</div>
     </article>
   </div>
 </section>
 
 <section id="quiz" class="section alt">
-  <h2 class="reveal">What is <em>your</em> flavour profile?</h2>
-  <p class="section-sub reveal">Answer one question — we will match your perfect dish.</p>
+  <h2 class="reveal">Not sure? Pick a mood</h2>
+  <p class="section-sub reveal">This is exactly what we ask guests who stare at the menu too long.</p>
   <div class="quiz reveal">
-    <p class="quiz-q">Tonight, your taste buds want…</p>
+    <p class="quiz-q">Tonight you want…</p>
     <div class="quiz-options">
-      <button type="button" data-dish="Chicken Biryani" data-note="Bold, fragrant and festive — our signature biryani was made for you.">🌶️ Bold & spicy</button>
-      <button type="button" data-dish="Butter Chicken" data-note="Smooth and comforting — creamy butter chicken with garlic naan.">🧈 Rich & creamy</button>
-      <button type="button" data-dish="Beef Kebab Platter" data-note="Smoky and hearty — charcoal kebabs, straight off the grill.">🔥 Smoky & grilled</button>
-      <button type="button" data-dish="Mishti Doi" data-note="A gentle finish — sweet Bengali yoghurt, made fresh today.">🍮 Sweet & light</button>
+      <button type="button" data-dish="Chicken Biryani" data-note="Bold, fragrant and festive — our signature biryani was made for you.">Something with a kick</button>
+      <button type="button" data-dish="Butter Chicken" data-note="Smooth and comforting — creamy butter chicken with garlic naan.">Rich and comforting</button>
+      <button type="button" data-dish="Beef Kebab Platter" data-note="Smoky and hearty — charcoal kebabs, straight off the grill.">Straight off the grill</button>
+      <button type="button" data-dish="Mishti Doi" data-note="A gentle finish — sweet Bengali yoghurt, made fresh today.">Just something sweet</button>
     </div>
     <div class="quiz-result" hidden>
       <p class="quiz-result-title"></p>
       <p class="quiz-result-note"></p>
-      <a class="btn" href="https://wa.me/36123456789" target="_blank" rel="noopener">Order it on WhatsApp</a>
+      <a class="btn" href="https://wa.me/36305550142" target="_blank" rel="noopener">Order it on WhatsApp</a>
     </div>
   </div>
 </section>
 
 <section class="section">
-  <h2 class="reveal">Stories from our kitchen</h2>
-  <p class="section-sub reveal">People, places and plates — through the lens of flavour.</p>
+  <h2 class="reveal">Notes from the kitchen</h2>
+  <p class="section-sub reveal">Small things our regulars ask about.</p>
   <div class="journal">
-    <article class="post reveal"><div class="post-img p1">🧑‍🎓</div><h3>The student who missed home</h3><p>How one plate of biryani turned a homesick evening into a celebration.</p><span>Read the story →</span></article>
-    <article class="post reveal"><div class="post-img p2">🌶️</div><h3>Why we grind spices daily</h3><p>Thirty extra minutes every morning. Our regulars can taste the difference.</p><span>Read the story →</span></article>
-    <article class="post reveal"><div class="post-img p3">🏙️</div><h3>Budapest, through our guests</h3><p>Neighbours from twelve countries, one shared table.</p><span>Read the story →</span></article>
+    <article class="post reveal"><div class="post-img"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=800&q=80" alt="Guests at a table" loading="lazy"></div><h3>Why Fridays fill up by 19:00</h3><p>Kacchi is a Friday dish back home. Students from Győr and Debrecen time their trains around it — book ahead.</p></article>
+    <article class="post reveal"><div class="post-img"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Plated dish" loading="lazy"></div><h3>Spice levels, honestly</h3><p>"Medium" here means Bengali medium. If you are new, start mild — we can always add chilli, we cannot take it out.</p></article>
+    <article class="post reveal"><div class="post-img"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80" alt="Dining room" loading="lazy"></div><h3>Mondays we are closed</h3><p>Family day. We cook at home, badly, and argue about whose turn it is. See you Tuesday from 12:00.</p></article>
   </div>
 </section>
 
@@ -144,10 +144,10 @@
   <h2 class="reveal">Visit Us</h2>
   <div class="visit-grid">
     <div class="visit-info reveal">
-      <p><strong>📍 Address</strong><br/>Example Street 12, 1085 Budapest</p>
-      <p><strong>🕐 Opening hours</strong><br/>Mon–Sun: 11:00 – 22:00</p>
-      <p><strong>📞 Phone</strong><br/><a href="tel:+36123456789">+36 1 234 5678</a></p>
-      <a class="btn" href="https://wa.me/36123456789" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+      <p><strong>Address</strong><br/>Wesselényi utca, District VII — two minutes from Blaha Lujza tér (M2, tram 4/6)</p>
+      <p><strong>Opening hours</strong><br/>Tue–Sun: 12:00 – 23:30<br/>Monday: closed (family day)</p>
+      <p><strong>Phone</strong><br/><a href="tel:+36305550142">+36 30 555 0142</a></p>
+      <a class="btn" href="https://wa.me/36305550142" target="_blank" rel="noopener">WhatsApp Us</a>
     </div>
     <iframe class="map reveal" title="Map" loading="lazy"
       src="https://www.google.com/maps?q=Budapest&output=embed"></iframe>
@@ -155,10 +155,10 @@
 </section>
 
 <footer>
-  <p>© 2026 Dhaka Spice House — Demo website built by Robin Mia</p>
+  <p>Dhaka Spice House is a demo concept. Website by Robin Mia, Budapest — your restaurant could look like this. <a href="https://www.fiverr.com/robinmaipro" target="_blank" rel="noopener">Order yours on Fiverr</a></p>
 </footer>
 
-<a class="whatsapp-float" href="https://wa.me/36123456789" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+<a class="whatsapp-float" href="https://wa.me/36305550142" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">Chat</a>
 
 <script type="module" src="script.js"></script>
 <div class="theme-picker" role="group" aria-label="Theme colour">
