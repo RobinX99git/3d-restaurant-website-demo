@@ -80,7 +80,7 @@
   }
   /* Gemini proxy (Cloudflare Worker). Empty = local knowledge-base mode.
      After deploying worker/chatbot-worker.js, paste the worker URL here. */
-  var PROXY_URL = "";
+  var PROXY_URL = "https://dhaka-spice-chatbot.robin6mia.workers.dev/";
 
   function ask(text) {
     if (!text.trim()) return;
