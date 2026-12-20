@@ -153,6 +153,26 @@ function animate() {
 }
 animate();
 
+// ---------- Theme colour picker ----------
+const THEMES = {
+  saffron: { key: 0xffc98a, fill: 0xff8c42, sparkle: 0xffc98a },
+  chilli: { key: 0xffa08a, fill: 0xff5a3c, sparkle: 0xffa08a },
+  mint: { key: 0xa8ecd8, fill: 0x2fbf9a, sparkle: 0xa8ecd8 },
+  berry: { key: 0xdcc0ff, fill: 0xb06ee8, sparkle: 0xdcc0ff },
+};
+const themeDots = document.querySelectorAll(".theme-dot");
+function applyTheme(name) {
+  if (!THEMES[name]) name = "saffron";
+  document.documentElement.dataset.theme = name;
+  keyLight.color.setHex(THEMES[name].key);
+  fillLight.color.setHex(THEMES[name].fill);
+  sparkles.material.color.setHex(THEMES[name].sparkle);
+  themeDots.forEach((d) => d.classList.toggle("active", d.dataset.theme === name));
+  try { localStorage.setItem("dhaka-spice-theme", name); } catch (e) { /* private mode */ }
+}
+themeDots.forEach((d) => d.addEventListener("click", () => applyTheme(d.dataset.theme)));
+applyTheme((() => { try { return localStorage.getItem("dhaka-spice-theme") || "saffron"; } catch (e) { return "saffron"; } })());
+
 // ---------- Scroll reveal ----------
 const observer = new IntersectionObserver(
   (entries) => entries.forEach((e) => { if (e.isIntersecting) e.target.classList.add("visible"); }),
