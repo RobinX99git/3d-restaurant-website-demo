@@ -18,7 +18,12 @@
     { keys: ["vegetarian", "vegan", "halal", "spicy", "allergy", "gluten"], reply: "We have vegetarian options, and most dishes can be made mild or extra spicy — just tell us when you order. For allergies, message us on WhatsApp and the kitchen will advise you directly." },
     { keys: ["hello", "hi", "hey", "salam"], reply: "Hello and welcome to Dhaka Spice House! Ask me about our menu, prices, opening hours, delivery or booking a table." },
     { keys: ["thank", "thanks"], reply: "You are very welcome! We hope to see you soon at Dhaka Spice House." },
-    { keys: ["order", "buy"], reply: "Ordering is easy: tap the green WhatsApp button on this page, tell us what you would like, and we will confirm your order right away." }
+    { keys: ["order", "buy"], reply: "Ordering is easy: tap the green WhatsApp button on this page, tell us what you would like, and we will confirm your order right away." },
+    { keys: ["pay", "payment", "card", "cash", "szep"], reply: "We accept cash and bank cards, and SZÉP card too. For delivery orders you can pay by card or cash when your food arrives." },
+    { keys: ["where can i park", "park", "parking", "car"], reply: "There is street parking near the restaurant, and we are a short walk from the nearest tram stop. Tap Order on WhatsApp and we will send you the exact location pin." },
+    { keys: ["wifi", "wi-fi", "internet"], reply: "Yes, we have free Wi-Fi for guests — just ask our team for the password when you arrive." },
+    { keys: ["catering", "party", "group", "event", "birthday"], reply: "Yes, we cater for parties and events! Send us your date and guest count on WhatsApp and we will prepare a menu offer for you." },
+    { keys: ["kid", "child", "family"], reply: "Families are very welcome — we can make any dish mild for children, and the Beef Kebab Platter is great for sharing." }
   ];
   var FALLBACK = "Good question! I can help with our menu, prices, opening hours, delivery and table booking. For anything else, tap Order on WhatsApp and our team will answer you personally.";
 
